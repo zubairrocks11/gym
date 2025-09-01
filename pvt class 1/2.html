@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>    
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+  </head>
+  <style>
+    body{
+        padding-top: 2rem;
+    }
+    
+    .container {
+      width: 300px;
+      height: 200px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .card {
+      position: relative;
+      width: 300px;
+      height: 200px;
+      padding: 20px;
+      margin: 20px auto;
+      text-align: center;
+      border: 1px solid black;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+.card:hover{
+color: white;
+}
+
+    .card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 0;
+      height: 0;
+      z-index: -1;
+      transition: width 1s ease;
+      overflow: hidden;
+      color: white;
+    }
+
+    .card:hover::before {
+      background-color: darkorange;
+      width: 100%;
+      height: 100%; 
+      transition: all 1s;
+     }
+  </style>
+
+
+  <body>
+    <div class="container ">
+      <div class="card">
+        <h1>heading</h1>
+        <p>Lorem ipsum dolor sit.</p>
+      </div>
+    </div>
+  </body>
+</html>
